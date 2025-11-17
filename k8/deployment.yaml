@@ -2,6 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: sample-nodejs-deployment
+  namespace: dev
   labels:
     app: sample-nodejs-app
 spec:
